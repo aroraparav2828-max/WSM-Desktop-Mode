@@ -1,3 +1,4 @@
+<img width="1000" height="562" alt="download" src="https://github.com/user-attachments/assets/c1d3a744-6694-449a-8348-9522bd51ce3a" />
 ﻿# WSM Desktop Launcher
 
 Launch Windows Subsystem for macOS (WSM) directly in a hardware-accelerated native GPU window (`REIMS_VGPU_WINDOW=1`) with automatic Windows-to-macOS clipboard sync.
